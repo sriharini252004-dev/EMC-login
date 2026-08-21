@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f7f7f8;
+    min-height: 100vh;
+}
+
+
+/* Logo */
+
+.logo-section {
+    padding: 25px 30px;
+}
+
+.logo-section img {
+    width: 80px;
+}
+
+.logo-section p {
+    font-size: 12px;
+    color: #555;
+}
+
+
+/* Main Container */
+
+.main-container {
+    padding: 70px 30px 30px;
+}
+
+.login-box {
+    width: 100%;
+    background-color: white;
+    border: 1px solid #e2e2e2;
+    border-radius: 20px;
+    padding: 110px 16px 45px;
+}
+
+
+/* Heading */
+
+.login-box h1 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 400;
+    margin-bottom: 100px;
+}
+
+
+/* Form */
+
+.form-group {
+    margin-bottom: 60px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.form-group label span {
+    color: red;
+}
+
+
+/* Input */
+
+.form-group input {
+    width: 100%;
+    height: 75px;
+    border: 1px solid #d5d5d5;
+    border-radius: 15px;
+    padding: 20px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    outline: none;
+}
+
+.form-group input::placeholder {
+    color: #a5a5a5;
+}
+
+
+/* Password */
+
+.password-box {
+    position: relative;
+}
+
+.password-box button {
+    position: absolute;
+    right: 20px;
+    top: 25px;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* Forgot Password */
+
+.forgot-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+}
+
+.forgot-section a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #777;
+}
+
+.forgot-section a:last-child {
+    color: #315d9b;
+}
+
+
+/* Sign In Button */
+
+form button[type="submit"] {
+    width: 100%;
+    height: 78px;
+    border: none;
+    border-radius: 15px;
+    background-color: #365ab5;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* Create Account */
+
+.create-account {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.create-account p {
+    font-size: 18px;
+    color: #777;
+}
+
+.create-account a {
+    color: #315d9b;
+}
+
+
+/* Google Button */
+
+.google-button {
+    width: 100%;
+    height: 75px;
+    margin-top: 60px;
+    border: 1px solid #d5d5d5;
+    border-radius: 15px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 20px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.google-button img {
+    width: 28px;
+    height: 28px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .main-container {
+        padding: 70px 30px 30px;
+    }
+
+    .login-box h1 {
+        font-size: 36px;
+    }
+
+}
